@@ -1,4 +1,4 @@
-# 📰 Web Berita Admin Panel — Praktikum 11 (Pemrograman Web)
+# 📰 Web Berita Admin Panel — Praktikum 14 (Pemrograman Web)
 
 [![Laravel Version](https://img.shields.io/badge/Laravel-12.x-FF2D20?style=for-the-badge&logo=laravel)](https://laravel.com)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-4169E1?style=for-the-badge&logo=postgresql)](https://www.postgresql.org)
